@@ -1,0 +1,58 @@
+level,code,title
+Graduate,IMT 555,Cybersecurity Functions
+Graduate,IMT 573,Data Science I
+Graduate,IMT 598,Cloud Computing and AI
+Graduate,IMT 558,Information Security Management
+Graduate,IMT 559,Emerging Trends in Cybersecurity
+Graduate,IMT 570,Data Organization and Problem Solving
+Graduate,IMT 576,Managerial Business Intelligence
+Graduate,IMT 579,People Analytics
+Graduate,IMT 580,Management and Strategic Leadership
+Graduate,IMT 500,Foundations of Information Management
+Undergraduate,CSS 310,Information Assurance and Cybersecurity
+Undergraduate,CSS 342,Data Structures and Algorithms in C++
+Undergraduate,CSSSKL 342,Object-Oriented Programming Lab
+Undergraduate,CSS 360,Software Engineering
+Undergraduate,CSS 211,Computers and Society
+Undergraduate,CSE 414,Database Systems
+Undergraduate,CSE 415,Artificial Intelligence
+Undergraduate,CSE 373,Data Structures and Algorithms in Java
+Undergraduate,CSE 142,Computer Programming I
+Undergraduate,CSE 143,Computer Programming II
+Undergraduate,CSE 190,Current Topics in Computer Science
+Undergraduate,INFO 200,Intellectual Foundations of Informatics
+Undergraduate,INFO 201,Data Science Foundations
+Undergraduate,CS&SS 490,Data Science Community Seminar
+Undergraduate,AMATH 301,Beginning Scientific Computing
+Undergraduate,Q SCI 381,Probability and Statistics in R
+Undergraduate,STAT 220,Statistical Reasoning
+Undergraduate,POL S 201,Introduction to Political Theory
+Undergraduate,POL S 202,Introduction to American Politics
+Undergraduate,POL S 204,Introduction to Comparative Politics
+Undergraduate,POL S 321,American Foreign Policy
+Undergraduate,POL S 325,The Arab-Israeli Conflict
+Undergraduate,POL S 335,Topics in Political Economy
+Undergraduate,POL S 362,Data and Technology Development in Africa
+Undergraduate,POL S 368,International Human Rights
+Undergraduate,POL S 390,Introduction to Political Research
+Undergraduate,POL S 472,Electoral Systems
+Undergraduate,PUBPOL 201,Introduction to Public Policy and Governance
+Undergraduate,JSIS A 301,Europe Today
+Undergraduate,HSTEU 477,The British Empire to Brexit
+Undergraduate,ECON 200,Introduction to Microeconomics
+Undergraduate,PSYCH 101,Introduction to Psychology
+Undergraduate,PHIL 118,Ethics of Persuasion
+Undergraduate,SCAND 270,Sagas of the Vikings
+Undergraduate,CMS 274,Media Criticism
+Undergraduate,ENGL 131,Expository Composition
+Undergraduate,ENGL 202,Introduction to English Language and Literature
+Undergraduate,ENGL 210,Literature from 400 to 1600
+Undergraduate,ESS 102,Space and Space Travel
+Undergraduate,CHEM 142,General Chemistry I
+Undergraduate,CHEM 152,General Chemistry II
+Undergraduate,MATH 120,Precalculus
+Undergraduate,MATH 124,Calculus I
+Undergraduate,MATH 125,Calculus II
+Undergraduate,MATH 126,Calculus III
+
+Graduate,IMT 569,Capstone I
