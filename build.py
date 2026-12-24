@@ -84,14 +84,14 @@ featured = [
         ("imt-558","IMT 558","Leading and Managing Enterprise Information Security"),
         ("imt-559","IMT 559","Emerging Trends in Cybersecurity"),
         ("imt-598","IMT 598","Cloud Computing with Artificial Intelligence"),
-        ("imt-573","IMT 573","Data Science I")]),
+        ("imt-573","IMT 573","Data Science I"),
+        ("imt-555","IMT 555","Cybersecurity Functions")]),
     ("Undergraduate", "BA in Political Science", "2020 – 2024", "Minors in Computer Science and Software Engineering and Data Science", [
         ("css-310","CSS 310","Information Assurance and Cybersecurity"),
         ("css-342","CSS 342","Data Structures and Algorithms in C++"),
         ("css-360","CSS 360","Software Engineering"),
         ("cse-414","CSE 414","Database Systems"),
-        ("q-sci-381","Q SCI 381","Probability and Statistics in R"),
-        ("imt-555","IMT 555","Cybersecurity Functions")])]
+        ("q-sci-381","Q SCI 381","Probability and Statistics in R")])]
 education = ''
 for level,degree,dates,focus,items in featured:
     links = ''.join(f'<li><a href="courses/{key}.html"><b>{code}</b>{e(name)}</a></li>' for key,code,name in items if key in seen)
